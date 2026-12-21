@@ -234,7 +234,8 @@ Connection: close
 
 ## Disclosure
 
-This report is being submitted to VulDB with a request for a CVE assignment.
+- 2026-12-21: Vendor notified with a public issue report: <https://github.com/Joolun/JooLun-wx/issues/10>
+- Submitted to VulDB (Submit #1133586) with a request for a CVE assignment.
 
 ## References
 
